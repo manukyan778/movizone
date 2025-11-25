@@ -1,0 +1,96 @@
+@media(max-width:1306px) {
+    .section_bottom {
+        justify-content: center;
+    }
+
+    .section4_bottom {
+        justify-content: center;
+    }
+
+    .section5_bottom {
+        justify-content: center;
+    }
+    .section6_bottom {
+        justify-content: center;
+    }
+    .section7_bottom {
+        justify-content: center;
+    }
+    .section8_bottom {
+        justify-content: center;
+    }
+
+}
+
+@media(max-width:950px) {
+    .nav {
+        position: absolute;
+        width: 20%;
+        height: 300px;
+        background: #151515;
+        left: 0px;
+        top: 75px;
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+        transition: .5s;
+
+    }
+
+    .nav_list {
+
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .burger_menu {
+        display: flex;
+    }
+
+    .section1 {
+        background-position: center;
+    }
+
+    .film_name_box {
+        transform: translateY(0);
+    }
+}
+
+@media(max-width:900px){
+    .footer_item{
+flex-wrap: wrap;
+    }
+
+    .footer_item1{
+        width: 100%;
+    }
+
+      .header_title{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .nav_title{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footer_text{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+}
+
+
+@media(max-width:790px){
+    .nav1{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+  
+}
